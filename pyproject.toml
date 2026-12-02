@@ -1,0 +1,25 @@
+[project]
+name = "global-macro-monitor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "feedparser>=6.0.14",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "plotly>=7.2.0",
+    "pycountry>=26.2.16",
+    "readme>=0.7.1",
+    "streamlit>=1.63.0",
+    "streamlit-searchbox>=0.1.24",
+    "watchdog>=6.0.0",
+    "yfinance>=1.7.0",
+]
+
+[project.scripts]
+global-macro-monitor = "global_macro_monitor:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"

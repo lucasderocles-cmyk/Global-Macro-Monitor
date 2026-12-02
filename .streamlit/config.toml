@@ -1,0 +1,13 @@
+[theme]
+primaryColor = "#E63946"
+font = "Plus Jakarta Sans:https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+
+[theme.dark]
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#111111"
+textColor = "#F5F5F5"
+
+[theme.light]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F0F0"
+textColor = "#111111"
